@@ -3,7 +3,6 @@
 PressureIQ is a cricket analytics project for studying player performance in high-pressure T20 match states. It builds separate batter and bowler rankings, publishes the component metrics and sample sizes, and produces a separate Rajasthan Royals 2026 performance review.
 
 ## Project scope
-
 - Primary ranking scope: IPL and T20 Internationals (T20I), from 2022 onward.
 - The supplied IPL files label the match format as `T20`; the pipeline identifies IPL using the competition name.
 - The player pool is not limited to Rajasthan Royals. The RR 2026 team diagnosis is a separate scouting section and does not change the main pressure scores.
